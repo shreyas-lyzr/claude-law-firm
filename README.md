@@ -5,7 +5,7 @@ A Claude-native legal AI agent for boutique and solo law firms. Handles contract
 ## Run
 
 ```bash
-npx @open-gitagent/gitagent run -r https://github.com/<username>/claude-law-firm
+npx @open-gitagent/gitagent run -r https://github.com/shreyas-lyzr/claude-law-firm
 ```
 
 ## What It Can Do
