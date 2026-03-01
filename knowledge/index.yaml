@@ -1,0 +1,5 @@
+documents:
+  - path: privilege-framework.md
+    always_load: true
+  - path: engagement-letter-ai-provision.md
+    always_load: false
